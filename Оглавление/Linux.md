@@ -34,7 +34,7 @@
 
 ## Certificates
 - [Cert Dir](../Linux/Certificates/Cert%20Dir.md)
-- [ca-certificates](../Linux/Certificates/ca-certificates.md)
+- [CA](CA.md)
 - [update-ca-certificates](../Linux/Certificates/update-ca-certificates.md)
 
 ## Диски

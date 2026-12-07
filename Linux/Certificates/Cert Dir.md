@@ -1,4 +1,4 @@
-[Сертификаты](ca-certificates) в Linux "лежат" в трёх местах.
+[Сертификаты](CA.md) в Linux "лежат" в трёх местах.
 
 Во первых - `/usr/share/ca-certificates`. Тут лежат, в read-only доступе, сертификаты добавленные в систему из пакета `ca-certificates`. 
 
