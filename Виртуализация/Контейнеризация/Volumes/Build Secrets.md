@@ -1,0 +1,1 @@
+Похож на [Runtime Secrets](Runtime%20Secrets), одно отличие - build secrets передаются непосредственно во время сборки образа.
