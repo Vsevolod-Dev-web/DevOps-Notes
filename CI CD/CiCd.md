@@ -6,3 +6,12 @@ CI\CD - это подход, выстраивание инфраструктур
 
 ![[Pasted image 20261215110212.png|688]]
 
+# Структура CICD
+| Компонент                 | Назначение                         | Примеры                            |
+| ------------------------- | ---------------------------------- | ---------------------------------- |
+| [Repository](Репозиторий) | Хранение исходного кода            | GitLab, GitHub                     |
+| CI/CD Engine              | Управление [пайплайнами](Pipeline) | GitLab CI, Jenkins, GitHub Actions |
+| Runner / Agent            | Исполнение заданий пайплайна       | GitLab Runner                      |
+| Artifact Registry         | Хранение результатов сборки        | Harbor, Nexus                      |
+| Target Environment        | Среда развёртывания                | Linux, Docker, Kubernetes          |
+| Secrets Storage           | Хранение секретов                  | Vault, CI/CD Variables             |
