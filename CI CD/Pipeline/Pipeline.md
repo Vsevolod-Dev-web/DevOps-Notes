@@ -13,7 +13,7 @@ Pipelines пишутся на [YAML](YAML) прямо в [репозитории
 ***Иерархия pipeline***
 Pipeline
 ├── [Stage](Stage): build
-│   └── [Job](Job): build-template
+│   └── [Job and Commands](Job%20and%20Commands.md): build-template
 │       ├── Команда 1
 │       ├── Команда 2
 │       └── Команда 3
@@ -21,3 +21,5 @@ Pipeline
 └── Stage: deploy
     └── Job: update_files
         └── Команда 1
+
+Pipeline - это последовательность действий, которая приводит систему к определенному состоянию. Так вот результат прохождения этой последовательности действий называется - артифакт (Artifact).
